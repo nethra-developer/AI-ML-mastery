@@ -1,0 +1,13 @@
+#LOOK
+ #pwd = shows where you are
+ #ls = lists what is inside
+
+#MOVE
+ #cd =  go to the particular folder in front of cd
+ #cd .. = go back out one level from the current folder
+ #c~ = go to the home 
+
+#MAKE
+ #mkdir = make a new folder or directory 
+ #ni = makes a new file(ni=new item)
+ 
